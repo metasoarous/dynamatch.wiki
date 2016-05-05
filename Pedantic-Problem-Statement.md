@@ -1,5 +1,3 @@
-## Problem Statement
-
 What is the simplest way to construct a function we can dynamically extend to respond differently to some specified class of input data?
 In particular, how do we do this while maximizing flexibility in how we describe these classes of data, while maintaining semantic clarity with respect to building predictable, modular systems?
 
