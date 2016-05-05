@@ -2,7 +2,6 @@ What is the simplest way to construct a function we can dynamically extend to re
 In particular, how do we do this while maximizing flexibility in how we describe these classes of data, while maintaining semantic clarity with respect to building predictable, modular systems?
 
 This library is an attempt to solve this problem through dynamically dispatched pattern matching functions.
-Feel free to skip to [Usage](#usage).
 
 
 ### Clojure offerings: multimethods and protocols
